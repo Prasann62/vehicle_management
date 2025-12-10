@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blockchain Trust Management - VANET</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Main Menu -->
+        <div id="mainMenu" class="panel active">
+            <div class="header">
+                <h1>DECENTRALIZED TRUST MANAGEMENT</h1>
+                <p class="subtitle">WSN Using Blockchain - VANET</p>
+            </div>
+            <div class="button-group main-grid">
+                <button class="btn btn-primary" onclick="showPanel('registerPanel')">
+                    <span class="icon">📝</span> Register
+                </button>
+                <button class="btn btn-primary" onclick="showPanel('loginPanel')">
+                    <span class="icon">🔐</span> Login
+                </button>
+                <button class="btn btn-danger" onclick="turnOffAllNodes()">
+                    <span class="icon">⚡</span> Turn Off
+                </button>
+                <button class="btn btn-success" onclick="showPanel('dashboard')">
+                    <span class="icon">📊</span> Dashboard
+                </button>
+            </div>
+            <div class="menu-section">
+                <h3>VANET Modules</h3>
+                <div class="button-group">
+                    <button class="btn btn-info" onclick="showPanel('networkTopology')">
+                        <span class="icon">🌐</span> Network Topology
+                    </button>
+                    <button class="btn btn-info" onclick="showPanel('v2vPanel')">
+                        <span class="icon">🚗</span> V2V Data Sharing
+                    </button>
+                    <button class="btn btn-info" onclick="showPanel('messagePanel')">
+                        <span class="icon">✉️</span> Message Sending
+                    </button>
+                </div>
+            </div>
+            <div class="menu-section">
+                <h3>Blockchain Phases</h3>
+                <div class="button-group">
+                    <button class="btn btn-purple" onclick="showPanel('setupPhase')">
+                        <span class="icon">🔑</span> Setup Phase
+                    </button>
+                    <button class="btn btn-purple" onclick="showPanel('packetPanel')">
+                        <span class="icon">📦</span> Packet Transmission
+                    </button>
+                    <button class="btn btn-purple" onclick="showPanel('auditPanel')">
+                        <span class="icon">🔍</span> Audit Phase
+                    </button>
+                    <button class="btn btn-purple" onclick="showPanel('detectionPanel')">
+                        <span class="icon">🛡️</span> Detection Phase
+                    </button>
+                </div>
+            </div>
+            <button class="btn btn-warning btn-large" onclick="showPanel('performancePanel')">
+                <span class="icon">📈</span> Performance Analysis
+            </button>
+            <p class="version">VANET Security System v2.0</p>
+        </div>
+
+        <!-- Registration Panel -->
+        <div id="registerPanel" class="panel">
+            <div class="header">
+                <h2>VEHICLE NODE REGISTRATION</h2>
+            </div>
+            <form id="registerForm" onsubmit="registerUser(event)">
+                <div class="form-group">
+                    <label>Vehicle Owner Name</label>
+                    <input type="text" id="regName" placeholder="Enter owner name" required>
+                </div>
+                <div class="form-group">
+                    <label>Vehicle ID (Username)</label>
+                    <input type="text" id="regUsername" placeholder="e.g., VH001" required>
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" id="regPassword" placeholder="Create password" required>
+                </div>
+                <div class="form-group">
+                    <label>Secret Key (Private Key)</label>
+                    <input type="text" id="regSecretKey" placeholder="Enter secret key for encryption" required>
+                </div>
+                <div class="form-group">
+                    <label>Vehicle Type</label>
+                    <select id="regVehicleType">
+                        <option value="car">Car</option>
+                        <option value="truck">Truck</option>
+                        <option value="bus">Bus</option>
+                        <option value="motorcycle">Motorcycle</option>
+                    </select>
+                </div>
+                <div class="button-group">
+                    <button type="submit" class="btn btn-success">Register Vehicle</button>
+                    <button type="button" class="btn btn-secondary" onclick="showPanel('mainMenu')">Back</button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Login Panel -->
+        <div id="loginPanel" class="panel">
+            <div class="header">
+                <h2>INTEGRATING BLOCKCHAIN</h2>
+                <p class="subtitle">Multi-Factor Authentication</p>
+            </div>
+            <form id="loginForm" onsubmit="loginUser(event)">
+                <div class="form-group">
+                    <label>Vehicle ID</label>
+                    <input type="text" id="loginUsername" placeholder="Enter Vehicle ID" required>
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" id="loginPassword" placeholder="Enter password" required>
+                </div>
+                <div class="form-group">
+                    <label>Secret Key</label>
+                    <input type="text" id="loginSecretKey" placeholder="Enter secret key" required>
+                </div>
+                <button type="submit" class="btn btn-danger btn-large">Authenticate & Login</button>
+                <button type="button" class="btn btn-secondary" onclick="showPanel('mainMenu')">Back</button>
+            </form>
+        </div>
+
+        <!-- Dashboard -->
+        <div id="dashboard" class="panel dashboard">
+            <div class="header">
+                <h2>VANET NODE DASHBOARD</h2>
+            </div>
+            <div class="dashboard-controls">
+                <button class="btn btn-primary" onclick="refreshDashboard()">
+                    <span class="icon">🔄</span> Refresh
+                </button>
+                <div class="active-count">
+                    <span>Active Nodes:</span>
+                    <span id="activeCount" class="count">0</span>
+                </div>
+            </div>
+            <div class="table-container">
+                <table id="userTable">
+                    <thead>
+                        <tr>
+                            <th>S.No</th>
+                            <th>Vehicle ID</th>
+                            <th>Type</th>
+                            <th>Node Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="userTableBody"></tbody>
+                </table>
+            </div>
+            <div class="node-section">
+                <h3>NETWORK NODES VISUALIZATION</h3>
+                <div class="nodes-grid">
+                    <div class="node-item" id="node1">
+                        <div class="node-box">Node 1</div>
+                        <div class="status-indicator" id="status1">●</div>
+                    </div>
+                    <div class="node-item" id="node2">
+                        <div class="node-box">Node 2</div>
+                        <div class="status-indicator" id="status2">●</div>
+                    </div>
+                    <div class="node-item" id="node3">
+                        <div class="node-box">Node 3</div>
+                        <div class="status-indicator" id="status3">●</div>
+                    </div>
+                    <div class="node-item" id="node4">
+                        <div class="node-box">Node 4</div>
+                        <div class="status-indicator" id="status4">●</div>
+                    </div>
+                </div>
+                <div class="legend">
+                    <span class="legend-item"><span class="dot active"></span> Active (Ready)</span>
+                    <span class="legend-item"><span class="dot inactive"></span> Inactive</span>
+                </div>
+            </div>
+            <button class="btn btn-secondary" onclick="showPanel('mainMenu')">Back to Menu</button>
+        </div>
+
+        <!-- Network Topology -->
+        <div id="networkTopology" class="panel network-panel">
+            <div class="header">
+                <h2>NETWORK TOPOLOGY</h2>
+                <p class="subtitle">VANET Infrastructure View</p>
+            </div>
+            <div class="topology-container">
+                <div class="topology-layer">
+                    <div class="topology-title">Revocation Authority</div>
+                    <div class="topology-node authority">
+                        <span class="icon">🏛️</span>
+                        <span>Central Authority</span>
+                    </div>
+                </div>
+                <div class="topology-arrow">↓</div>
+                <div class="topology-layer">
+                    <div class="topology-title">Block Controller Nodes</div>
+                    <div class="topology-row">
+                        <div class="topology-node controller" id="controller1">
+                            <span class="icon">🖥️</span>
+                            <span>RSU 1</span>
+                        </div>
+                        <div class="topology-node controller" id="controller2">
+                            <span class="icon">🖥️</span>
+                            <span>RSU 2</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="topology-arrow">↓</div>
+                <div class="topology-layer">
+                    <div class="topology-title">Vehicle Nodes (Miners)</div>
+                    <div class="topology-row" id="vehicleNodes">
+                        <!-- Populated dynamically -->
+                    </div>
+                </div>
+            </div>
+            <div class="info-box">
+                <h4>📌 Topology Description</h4>
+                <p>This shows the hierarchical structure of the VANET blockchain network. The Revocation Authority
+                    oversees all operations, RSUs (Road Side Units) act as controllers, and vehicles participate as
+                    miner nodes.</p>
+            </div>
+            <button class="btn btn-secondary" onclick="showPanel('mainMenu')">Back to Menu</button>
+        </div>
+
+        <!-- V2V Data Sharing -->
+        <div id="v2vPanel" class="panel">
+            <div class="header">
+                <h2>VEHICLE TO VEHICLE DATA SHARING</h2>
+                <p class="subtitle">Secure Peer-to-Peer Communication</p>
+            </div>
+            <div class="v2v-container">
+                <div class="v2v-form">
+                    <div class="form-group">
+                        <label>Select Source Vehicle</label>
+                        <select id="v2vSource"></select>
+                    </div>
+                    <div class="form-group">
+                        <label>Select Destination Vehicle</label>
+                        <select id="v2vDest"></select>
+                    </div>
+                    <div class="form-group">
+                        <label>Data Type</label>
+                        <select id="v2vDataType">
+                            <option value="location">Location Data</option>
+                            <option value="speed">Speed Information</option>
+                            <option value="warning">Traffic Warning</option>
+                            <option value="emergency">Emergency Alert</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Data Content</label>
+                        <textarea id="v2vData" placeholder="Enter data to share..." rows="3"></textarea>
+                    </div>
+                    <button type="button" class="btn btn-success" onclick="sendV2VData()">
+                        <span class="icon">📤</span> Share Data
+                    </button>
+                </div>
+                <div class="v2v-log">
+                    <h4>📋 Data Sharing Log</h4>
+                    <div id="v2vLog" class="log-container"></div>
+                </div>
+            </div>
+            <button class="btn btn-secondary" onclick="showPanel('mainMenu')">Back to Menu</button>
+        </div>
+
+        <!-- Message Sending -->
+        <div id="messagePanel" class="panel">
+            <div class="header">
+                <h2>MESSAGE SENDING DETAILS</h2>
+                <p class="subtitle">Broadcast & Direct Messaging</p>
+            </div>
+            <div class="message-container">
+                <div class="message-form">
+                    <div class="form-group">
+                        <label>Sender Node</label>
+                        <select id="msgSender"></select>
+                    </div>
+                    <div class="form-group">
+                        <label>Message Type</label>
+                        <select id="msgType">
+                            <option value="broadcast">📢 Broadcast to All</option>
+                            <option value="direct">📬 Direct Message</option>
+                            <option value="emergency">🚨 Emergency Alert</option>
+                        </select>
+                    </div>
+                    <div class="form-group" id="directRecipient" style="display:none;">
+                        <label>Recipient Node</label>
+                        <select id="msgRecipient"></select>
+                    </div>
+                    <div class="form-group">
+                        <label>Message Content</label>
+                        <textarea id="msgContent" placeholder="Enter your message..." rows="3"></textarea>
+                    </div>
+                    <button type="button" class="btn btn-primary" onclick="sendMessage()">
+                        <span class="icon">📨</span> Send Message
+                    </button>
+                </div>
+                <div class="message-log">
+                    <h4>📜 Message History</h4>
+                    <div id="messageLog" class="log-container"></div>
+                </div>
+            </div>
+            <button class="btn btn-secondary" onclick="showPanel('mainMenu')">Back to Menu</button>
+        </div>
+
+        <!-- Setup Phase -->
+        <div id="setupPhase" class="panel">
+            <div class="header">
+                <h2>SETUP PHASE</h2>
+                <p class="subtitle">Key Generation & Distribution</p>
+            </div>
+            <div class="phase-content">
+                <div class="info-box">
+                    <h4>🔑 Symmetric Key Cryptosystem</h4>
+                    <p>In this phase, the system generates symmetric keys for secure communication. Each node receives a
+                        unique key pair for encryption/decryption.</p>
+                </div>
+                <div class="key-section">
+                    <h4>Generated Keys</h4>
+                    <div id="keyList" class="key-list"></div>
+                </div>
+                <div class="button-group">
+                    <button class="btn btn-success" onclick="generateKeys()">
+                        <span class="icon">🔐</span> Generate Keys
+                    </button>
+                    <button class="btn btn-primary" onclick="distributeKeys()">
+                        <span class="icon">📤</span> Distribute to Nodes
+                    </button>
+                </div>
+                <div class="phase-log">
+                    <h4>📋 Setup Log</h4>
+                    <div id="setupLog" class="log-container"></div>
+                </div>
+            </div>
+            <button class="btn btn-secondary" onclick="showPanel('mainMenu')">Back to Menu</button>
+        </div>
+
+        <!-- Packet Transmission -->
+        <div id="packetPanel" class="panel">
+            <div class="header">
+                <h2>PACKET TRANSMISSION PHASE</h2>
+                <p class="subtitle">Secure Data Packet Transfer</p>
+            </div>
+            <div class="packet-content">
+                <div class="packet-form">
+                    <div class="form-group">
+                        <label>Source Node</label>
+                        <select id="packetSource"></select>
+                    </div>
+                    <div class="form-group">
+                        <label>Destination Node</label>
+                        <select id="packetDest"></select>
+                    </div>
+                    <div class="form-group">
+                        <label>Packet Data</label>
+                        <input type="text" id="packetData" placeholder="Enter packet data">
+                    </div>
+                    <button class="btn btn-success" onclick="transmitPacket()">
+                        <span class="icon">📦</span> Transmit Packet
+                    </button>
+                </div>
+                <div class="packet-visual">
+                    <h4>📊 Transmission Progress</h4>
+                    <div id="packetProgress" class="progress-container"></div>
+                </div>
+                <div class="packet-log">
+                    <h4>📋 Transmission Log</h4>
+                    <div id="packetLog" class="log-container"></div>
+                </div>
+            </div>
+            <button class="btn btn-secondary" onclick="showPanel('mainMenu')">Back to Menu</button>
+        </div>
+
+        <!-- Audit Phase -->
+        <div id="auditPanel" class="panel">
+            <div class="header">
+                <h2>AUDIT PHASE</h2>
+                <p class="subtitle">Packet Reception Verification</p>
+            </div>
+            <div class="audit-content">
+                <div class="info-box">
+                    <h4>🔍 Public Auditor (Ad)</h4>
+                    <p>The auditor verifies packet reception by submitting random challenges to nodes. This ensures
+                        nodes cannot understate their packet loss.</p>
+                </div>
+                <div class="audit-controls">
+                    <button class="btn btn-primary" onclick="startAudit()">
+                        <span class="icon">🔍</span> Start Audit
+                    </button>
+                    <button class="btn btn-info" onclick="verifyReception()">
+                        <span class="icon">✅</span> Verify Reception
+                    </button>
+                </div>
+                <div class="audit-results">
+                    <h4>📊 Audit Results</h4>
+                    <div id="auditResults" class="results-container"></div>
+                </div>
+                <div class="audit-log">
+                    <h4>📋 Audit Log</h4>
+                    <div id="auditLog" class="log-container"></div>
+                </div>
+            </div>
+            <button class="btn btn-secondary" onclick="showPanel('mainMenu')">Back to Menu</button>
+        </div>
+
+        <!-- Detection Phase -->
+        <div id="detectionPanel" class="panel">
+            <div class="header">
+                <h2>DETECTION PHASE</h2>
+                <p class="subtitle">Malicious Node Detection</p>
+            </div>
+            <div class="detection-content">
+                <div class="info-box warning">
+                    <h4>🛡️ Security Analysis</h4>
+                    <p>The detection phase identifies nodes that overstate packet losses or exhibit malicious behavior.
+                        Inconsistent bitmaps trigger alerts.</p>
+                </div>
+                <div class="detection-controls">
+                    <button class="btn btn-warning" onclick="scanForMalicious()">
+                        <span class="icon">🔎</span> Scan Network
+                    </button>
+                    <button class="btn btn-danger" onclick="quarantineNodes()">
+                        <span class="icon">⛔</span> Quarantine Threats
+                    </button>
+                </div>
+                <div class="detection-visual">
+                    <h4>🎯 Node Trust Levels</h4>
+                    <div id="trustLevels" class="trust-container"></div>
+                </div>
+                <div class="detection-log">
+                    <h4>📋 Detection Log</h4>
+                    <div id="detectionLog" class="log-container"></div>
+                </div>
+            </div>
+            <button class="btn btn-secondary" onclick="showPanel('mainMenu')">Back to Menu</button>
+        </div>
+
+        <!-- Performance Analysis -->
+        <div id="performancePanel" class="panel performance">
+            <div class="header">
+                <h2>PERFORMANCE ANALYSIS OF VANET</h2>
+                <p class="subtitle">Network Metrics & Statistics</p>
+            </div>
+            <div class="performance-content">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <span class="stat-icon">📊</span>
+                        <span class="stat-value" id="statPackets">0</span>
+                        <span class="stat-label">Packets Transmitted</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-icon">✅</span>
+                        <span class="stat-value" id="statDelivery">0%</span>
+                        <span class="stat-label">Delivery Rate</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-icon">⚡</span>
+                        <span class="stat-value" id="statLatency">0ms</span>
+                        <span class="stat-label">Avg Latency</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-icon">🔒</span>
+                        <span class="stat-value" id="statSecurity">100%</span>
+                        <span class="stat-label">Security Score</span>
+                    </div>
+                </div>
+                <div class="chart-section">
+                    <h4>📈 Network Activity Over Time</h4>
+                    <div id="activityChart" class="chart-container"></div>
+                </div>
+                <div class="blockchain-section">
+                    <h4>⛓️ Blockchain Visualization</h4>
+                    <div id="blockchainVisual" class="blockchain-container"></div>
+                </div>
+            </div>
+            <button class="btn btn-secondary" onclick="showPanel('mainMenu')">Back to Menu</button>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

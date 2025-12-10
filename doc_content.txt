@@ -1,0 +1,1409 @@
+DECENTRALIZED TRUST MANAGEMENT IN WSN USING BLOCKCHAIN ABSTRACT
+	Vehicular ad hoc networks (VANET) are also known as intelligent transportation systems. VANET ensures timely and accurate communications between vehicle to vehicle (V2V) and vehicle to infrastructure (V2I) to improve road safety and enhance the efficiency of traffic flow. Due to its open wireless boundary and high mobility, VANET is vulnerable to malicious nodes that could gain access into the network and carry out serious medium access control (MAC) layer threats, such as denial of service (DoS) attacks, data modification attacks, impersonation attacks, Sybil attacks, and replay attacks. This could affect the network security and privacy, causing harm to the information exchange within the network by genuine nodes and increase fatal impacts on the road. In this paper, we propose a tree-based data processing method to handle large data sets of vehicular details collected and uploaded by the VANET platform. The security managers (SMs) play a key role in the framework by capturing the vehicle departure information, encapsulating block to transport keys and then executing rekeying to vehicles within the same security domain. This concept is proposed to simplify the distributed key management in VANET and also uses the dynamic transaction collection period to further reduce the key transfer time during vehicles handover. Therefore, a this architecture has been proposed to increase security and privacy to mitigate the aforementioned MAC layer attacks. 
+
+
+
+
+
+
+
+
+TABLE OF CONTENTS
+
+
+
+CHAPTER-1
+INTRODUCTION
+	With this in mind, blockchain is considered as a feasible tool to achieve the goal. Blockchain is a synchronised and distributed ledger which stores a list of blocks. Blocks record user information and a receipt to link to the previous block. 
+Central managers are removed from the blockchain structure and the public ledger is maintained by all the network participants instead. Messages are broadcasted into the network for nodes to authenticate. 
+A new block is attached to the ledger if the messages pass the authentication process. With the help with this simplified structure, information propagation between security domains can be accelerated since the information is directly sent to the destination rather than passing the messages through central managers. 
+Moreover, the distributed structure of blockchain network performs better robustness under the single point of failure.
+
+
+
+
+
+
+
+
+
+
+CHAPTER-2
+SYSTEM STUDY AND ANALYSIS
+2.1 FEASIBILITY STUDY
+Feasibility study of proposed system is carried out to observe how far it would be beneficial to the organization. The feasibility analysis depends on the initial investigation. The idea for changing originates in the environment or from within the firm on the problems is verified. Initial investigation is conducted to determine whether the changes are feasible. Depending on the result of initial investigation the survey is conducted to more detailed feasibility study.
+A feasibility study is a test of system proposal according to its workability, impact on the organization, ability to meet the user needs, and effective use of resources. It evolves around investigation and evaluation of the problem, identification and description of system specification of performance and the cost of each system, final selection of the best systems.
+Objective of the feasibility study is considered to be feasible, only if the proposed system is useful and is determined at the preliminary investigation stage.
+Any project is considered to be feasible only if the proposed project is useful to the organization. In feasibility study we consider the economical aspect of the problem, which is being studied. Three key considerations that were involved in the feasibility analysis are Technical, Operational and Economical
+TECHNICAL FEASIBILITY
+During the technical analysis, it is found that .Net contains all the features that are required to create windows based application and it is a available licensed project in this Organization. It is platform independent. So this will be technically feasible to build the system.
+ECONOMICAL FEASIBILITY
+Economical feasibility mainly deals with the following steps.
+Cost of the user system.
+Maintenance cost of the system.
+Other costs related with software and hardware.
+As the project not needs, extra hardware and software, cost of the project is economically feasible.
+OPERATIONAL FEASIBILITY
+The operations of the system are so simple, so that a minimal knowledge of English is enough to understand the working of the system. Anyone can work with the system very easily as it supports user-friendly approach. So it is operationally feasible.
+2.2 EXISTING SYSTEM
+Secure Vehicular Communication Systems
+Electric Vehicle Charging Management Scheme
+Local Stereo Matching Based Scheme
+Internet system
+DISADVANTAGE
+Less Security
+Revocation problem
+Complexity
+Difficult to use
+Optimization problem
+Np-Hard problem
+Not user friendly
+Optimization problem
+Synchronized collisions
+Congestion problem
+2.3 PROPOSED SYSTEM
+Our proposed tree based data processing system adopts a VANET model for processing entire details of vehicle data using blockchain network, ensuring the data ownership of individuals, as well as data integrity. 
+The operations on the data records are highly inter-operable and compatible with current systems. By enforcing access control policies, users can handle their personal data without worrying about the privacy issues. 
+Meanwhile, each request and update from Road side unit and vehicle companies are recorded and anchored to the blockchain network, making actions towards personal location data accountable.
+ADVANTAGES
+Highly secured
+Process integrity
+Efficient traceability
+Faster processing
+
+
+
+
+
+
+
+
+
+CHAPTER-3
+SYSTEM DESIGN
+3.1 INPUT DESIGN
+The input design is the link between the information system and the user. It comprises the developing specification and procedures for data preparation and those steps are necessary to put transaction data in to a usable form for processing can be achieved by inspecting the computer to read data from a written or printed document or it can occur by having people keying the data directly into the system. The design of input focuses on controlling the amount of input required, controlling the errors, avoiding delay, avoiding extra steps and keeping the process simple. The input is designed in such a way so that it provides security and ease of use with retaining the privacy. Input Design considered the following things:
+What data should be given as input?
+How the data should be arranged or coded?
+The dialog to guide the operating personnel in providing input.
+Methods for preparing input validations and steps to follow when error occur.
+
+OBJECTIVES
+1. Input Design is the process of converting a user-oriented description of the input into a computer-based system. This design is important to avoid errors in the data input process and show the correct direction to the management for getting correct information from the computerized system.
+2.It is achieved by creating user-friendly screens for the data entry to handle large volume of data. The goal of designing input is to make data entry easier and to be free from errors. The data entry screen is designed in such a way that all the data manipulates can be performed. It also provides record viewing facilities.
+3. When the data is entered it will check for its validity. Data can be entered with the help of screens. Appropriate messages are provided as when needed so that the use will not be in maize of instant. Thus the objective of input design is to create an input layout that is easy to follow.
+3.2 OUTPUT DESIGN
+A quality output is one, which meets the requirements of the end user and presents the information clearly. In any system results of processing are communicated to the users and to other system through outputs. In output design it is determined how the information is to be displaced for immediate need and also the hard copy output. It is the most important and direct source information to the user. Efficient and intelligent output design improves the system’s relationship to help user decision-making.
+1. Designing computer output should proceed in an organized, well thought out manner; the right output must be developed while ensuring that each output element is designed so that people will find the system can use easily and effectively. When analysis design computer output, they should Identify the specific output that is needed to meet the requirements.
+2. Select methods for presenting information.
+3. Create document, report, or other formats that contain information produced by the system.
+
+	The output form of an information system should accomplish one or more of the following objectives.
+Convey information about past activities, current status or projections of the
+Future.
+Signal important events, opportunities, problems, or warnings.
+Trigger an action.
+Confirm an action.
+
+
+
+
+
+3.3 DATABASE DESIGN
+
+
+
+3.4 DATA FLOW DIAGRAM
+A data flow diagram (DFD) is a graphical representation of the "flow" of data through an information system, modelling its process aspects. A DFD is often used as a preliminary step to create an overview of the system without going into great detail, which can later be elaborated. DFDs can also be used for the visualization of data processing (structured design). A DFD shows what kind of information will be input to and output from the system, how the data will advance through the system, and where the data will be stored. It does not show information about the timing of process or information about whether processes will operate in sequence or in parallel unlike a flowchart which also shows this information.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.5 ARCHITECTURE DESIGN
+Architecture both the process and the product of planning, designing, and constructing buildings and other physical structures. Architectural works, in the material form of buildings, are often perceived as cultural symbols and as works of art. Historical civilizations are often identified with their surviving architectural achievements. 
+ 
+
+
+
+
+
+
+USECASE
+In software and systems engineering, a use case is a list of actions or event steps, typically defining the interactions between a role (known in the Unified Modeling Language as an actor) and a system, to achieve a goal. The actor can be a human or other external system. In systems engineering, use cases are used at a higher level than within software engineering, often representing missions or stakeholder goals. The detailed requirements may then be captured in the Systems Modeling Language (SysML) or as contractual statements. Use case analysis is an important and valuable requirement analysis technique that has been widely used in modern software engineering since its formal introduction by Ivar Jacobson in 1992. Use case driven development is a key characteristic of many process models and frameworks such as ICONIX, the Unified Process (UP), the IBM Rational Unified Process (RUP), and the Oracle Unified Method (OUM). With its inherent iterative, incremental and evolutionary nature, use case also fits well for agile development
+
+
+
+CHAPTER-4
+SYSTEM REQUIREMENT
+4.1 HARDWARE CONFIGURATION
+Processor		:	Pentium III / IV
+Hard Disk		:	40 GB
+Ram	  		:	2gB
+Monitor 		:	15VGA Color
+Mouse		:	Ball / Optical
+4.2 SOFTWARE CONFIGURATION
+Operating System :         Windows XP professional
+Front End		:	Netbeans 
+Language		:	JAVA 
+Back End		:	MYSQL Server 2005
+4.3 SOFTWARE SPECIFICATION
+JAVA TECHNOLOGY
+A Java web application generates interactive web pages containing various types of markup language (HTML, XML, and so on) and dynamic content. It is typically comprised of web components such as JavaServer Pages (JSP), servlets and JavaBeans to modify and temporarily store data, interact with databases and web services, and render content in response to client requests.
+Because many of the tasks involved in web application development can be repetitive or require a surplus of boilerplate code, web frameworks can be applied to alleviate the overhead associated with common activities. For example, many frameworks, such as JavaServer Faces, provide libraries for templating pages and session management, and often promote code reuse.
+What is Java EE?
+Java EE (Enterprise Edition) is a widely used platform containing a set of coordinated technologies that significantly reduce the cost and complexity of developing, deploying, and managing multi-tier, server-centric applications. Java EE builds upon the Java SE platform and provides a set of APIs (application programming interfaces) for developing and running portable, robust, scalable, reliable and secure server-side applications.
+Some of the fundamental components of Java EE include:
+Enterprise JavaBeans (EJB): a managed, server-side component architecture used to encapsulate the business logic of an application. EJB technology enables rapid and simplified development of distributed, transactional, secure and portable applications based on Java technology.
+Java Persistence API (JPA): a framework that allows developers to manage data using object-relational mapping (ORM) in applications built on the Java Platform.
+
+JavaScript and Ajax Development
+JavaScript is an object-oriented scripting language primarily used in client-side interfaces for web applications. Ajax (Asynchronous JavaScript and XML) is a Web 2.0 technique that allows changes to occur in a web page without the need to perform a page refresh. JavaScript toolkits can be leveraged to implement Ajax-enabled components and functionality in web pages.
+Web Server and Client
+Web Server is a software that can process the client request and send the response back to the client. For example, Apache is one of the most widely used web server. Web Server runs on some physical machine and listens to client request on specific port.
+A web client is a software that helps in communicating with the server. Some of the most widely used web clients are Firefox, Google Chrome, Safari etc. When we request something from server (through URL), web client takes care of creating a request and sending it to server and then parsing the server response and present it to the user.
+HTML and HTTP
+Web Server and Web Client are two separate softwares, so there should be some common language for communication. HTML is the common language between server and client and stands for HyperTextMarkup Language. 
+Web server and client needs a common communication protocol, HTTP (HyperTextTransfer Protocol) is the communication protocol between server and client. HTTP runs on top of TCP/IP communication protocol.
+Some of the important parts of HTTP Request are:
+HTTP Method – action to be performed, usually GET, POST, PUT etc.
+URL – Page to access
+Form Parameters – similar to arguments in a java method, for example user,password details from login page.
+Sample HTTP Request:
+Some of the important parts of HTTP Response are:
+Status Code – an integer to indicate whether the request was success or not. Some of the well known status codes are 200 for success, 404 for Not Found and 403 for Access Forbidden.
+Content Type – text, html, image, pdf etc. Also known as MIME type
+Content – actual data that is rendered by client and shown to user.
+
+MIME Type or Content Type: If you see above sample HTTP response header, it contains tag “Content-Type”. It’s also called MIME type and server sends it to client to let them know the kind of data it’s sending. It helps client in rendering the data for user. Some of the mostly used mime types are text/html, text/xml, application/xml etc.
+Understanding URL
+URL is acronym of Universal Resource Locator and it’s used to locate the server and resource. Every resource on the web has it’s own unique address. Let’s see parts of URL with an example.
+http://localhost:8080/FirstServletProject/jsps/hello.jsp
+
+http:// – This is the first part of URL and provides the communication protocol to be used in server-client communication.
+
+localhost – The unique address of the server, most of the times it’s the hostname of the server that maps to unique IP address. Sometimes multiple hostnames point to same IP addresses and web server virtual host takes care of sending request to the particular server instance.
+
+8080 – This is the port on which server is listening, it’s optional and if we don’t provide it in URL then request goes to the default port of the protocol. Port numbers 0 to 1023 are reserved ports for well known services, for example 80 for HTTP, 443 for HTTPS, 21 for FTP etc.
+
+FirstServletProject/jsps/hello.jsp – Resource requested from server. It can be static html, pdf, JSP, servlets, PHP etc.
+Why we need Servlet and JSPs?
+Web servers are good for static contents HTML pages but they don’t know how to generate dynamic content or how to save data into databases, so we need another tool that we can use to generate dynamic content. There are several programming languages for dynamic content like PHP, Python, Ruby on Rails, Java Servlets and JSPs.
+Java Servlet and JSPs are server side technologies to extend the capability of web servers by providing support for dynamic response and data persistence.
+Web Container
+Tomcat is a web container, when a request is made from Client to web server, it passes the request to web container and it’s web container job to find the correct resource to handle the request (servlet or JSP) and then use the response from the resource to generate the response and provide it to web server. Then web server sends the response back to the client.
+When web container gets the request and if it’s for servlet then container creates two Objects HTTPServletRequest and HTTPServletResponse. Then it finds the correct servlet based on the URL and creates a thread for the request. Then it invokes the servlet service() method and based on the HTTP method service() method invokes doGet() or doPost() methods. Servlet methods generate the dynamic page and write it to response. Once servlet thread is complete, container converts the response to HTTP response and send it back to client. 
+Some of the important work done by web container are:
+Communication Support – Container provides easy way of communication between web server and the servlets and JSPs. Because of container, we don’t need to build a server socket to listen for any request from web server, parse the request and generate response. All these important and complex tasks are done by container and all we need to focus is on our business logic for our applications.
+Lifecycle and Resource Management – Container takes care of managing the life cycle of servlet. Container takes care of loading the servlets into memory, initializing servlets, invoking servlet methods and destroying them. Container also provides utility like JNDI for resource pooling and management.
+Multithreading Support – Container creates new thread for every request to the servlet and when it’s processed the thread dies. So servlets are not initialized for each request and saves time and memory.
+JSP Support – JSPs doesn’t look like normal java classes and web container provides support for JSP. Every JSP in the application is compiled by container and converted to Servlet and then container manages them like other servlets.
+Miscellaneous Task – Web container manages the resource pool, does memory optimizations, run garbage collector, provides security configurations, support for multiple applications, hot deployment and several other tasks behind the scene that makes our life easier.
+Web Application Directory Structure
+Java Web Applications are packaged as Web Archive (WAR) and it has a defined structure. You can export above dynamic web project as WAR file and unzip it to check the hierarchy. It will be something like below image.
+
+Deployment Descriptor
+web.xml file is the deployment descriptor of the web application and contains mapping for servlets (prior to 3.0), welcome pages, security configurations, session timeout settings etc.
+Thats all for the java web application startup tutorial, we will explore Servlets and JSPs more in future posts.
+MySQL:
+MySQL, the most popular Open Source SQL database management system, is developed, distributed, and supported by Oracle Corporation. 
+The MySQL Web site (http://www.mysql.com/) provides the latest information about MySQL software. 
+
+MySQL is a database management system.
+A database is a structured collection of data. It may be anything from a simple shopping list to a picture gallery or the vast amounts of information in a corporate network. To add, access, and process data stored in a computer database, you need a database management system such as MySQL Server. Since computers are very good at handling large amounts of data, database management systems play a central role in computing, as standalone utilities, or as parts of other applications. 
+MySQL databases are relational.
+A relational database stores data in separate tables rather than putting all the data in one big storeroom. The database structures are organized into physical files optimized for speed. The logical model, with objects such as databases, tables, views, rows, and columns, offers a flexible programming environment. You set up rules governing the relationships between different data fields, such as one-to-one, one-to-many, unique, required or optional, and “pointers” between different tables. The database enforces these rules, so that with a well-designed database, your application never sees inconsistent, duplicate, orphan, out-of-date, or missing data. 
+The SQL part of “MySQL” stands for “Structured Query Language”. SQL is the most common standardized language used to access databases. Depending on your programming environment, you might enter SQL directly (for example, to generate reports), embed SQL statements into code written in another language, or use a language-specific API that hides the SQL syntax. 
+SQL is defined by the ANSI/ISO SQL Standard. The SQL standard has been evolving since 1986 and several versions exist. In this manual, “SQL-92” refers to the standard released in 1992, “SQL:1999” refers to the standard released in 1999, and “SQL:2003” refers to the current version of the standard. We use the phrase “the SQL standard” to mean the current version of the SQL Standard at any time. 
+MySQL software is Open Source.
+Open Source means that it is possible for anyone to use and modify the software. Anybody can download the MySQL software from the Internet and use it without paying anything. If you wish, you may study the source code and change it to suit your needs. The MySQL software uses the GPL (GNU General Public License), http://www.fsf.org/licenses/, to define what you may and may not do with the software in different situations. If you feel uncomfortable with the GPL or need to embed MySQL code into a commercial application, you can buy a commercially licensed version from us. See the MySQL Licensing Overview for more information (http://www.mysql.com/company/legal/licensing/). 
+
+The MySQL Database Server is very fast, reliable, scalable, and easy to use.
+If that is what you are looking for, you should give it a try. MySQL Server can run comfortably on a desktop or laptop, alongside your other applications, web servers, and so on, requiring little or no attention. If you dedicate an entire machine to MySQL, you can adjust the settings to take advantage of all the memory, CPU power, and I/O capacity available. MySQL can also scale up to clusters of machines, networked together. You can find a performance comparison of MySQL Server with other database managers on our benchmark page. 
+MySQL Server was originally developed to handle large databases much faster than existing solutions and has been successfully used in highly demanding production environments for several years. Although under constant development, MySQL Server today offers a rich and useful set of functions. Its connectivity, speed, and security make MySQL Server highly suited for accessing databases on the Internet. 
+MySQL Server works in client/server or embedded systems.
+The MySQL Database Software is a client/server system that consists of a multi-threaded SQL server that supports different backends, several different client programs and libraries, administrative tools, and a wide range of application programming interfaces (APIs). 
+We also provide MySQL Server as an embedded multi-threaded library that you can link into your application to get a smaller, faster, easier-to-manage standalone product. 
+A large amount of contributed MySQL software is available.
+MySQL Server has a practical set of features developed in close cooperation with our users. It is very likely that your favorite application or language supports the MySQL Database Server. The official way to pronounce “MySQL” is “My EssQue Ell” (not “my sequel”), but we do not mind if you pronounce it as “my sequel” or in some other localized way. 
+
+
+
+
+
+
+
+
+CHAPTER-5
+MODULES DESCRIPTION
+Set Up Phase 
+Packet Transmission Phase
+Audit Phase 
+Detection Phase 
+Set Up Phase 
+This phase takes place right after route PSD is established, but before any data packets are transmitted over the route. In this phase, S decides on a symmetric-key crypto-system encrypt key; decrypt key and K symmetric keys key1; . . . ; key K, where encrypt key and decrypt key are the keyed encryption and decryption functions, respectively. S securely distributes decrypt key and a symmetric key key j to node nj on PSD, for j ¼ 1; . . .;K. Key distribution may be based on the public-key crypto-system such as RSA: S encrypts keyj using the public key of node nj and sends the cipher text to nj. nj decrypts the cipher text using its private key to obtain keyj. S also announces two hash functions, H1 and HMAC key , to all nodes in PSD. H1 is unkeyed while HMAC key is a keyed hash function that will be used for message authentication purposes later on.   Besides symmetric key distribution, S also needs to set up its HLA keys.
+Message authentication code consists of three algorithms: 
+A key generation algorithm selects a key from the key space uniformly at random. 
+A signing algorithm efficiently returns a tag given the key and the message. 
+A verifying algorithm efficiently verifies the authenticity of the message given the key and the tag.   
+For a secure unforgeable message authentication code, it should be computationally infeasible to compute a valid tag of the given message without knowledge of the key, even if for the worst case, we assume the adversary can forge the tag of any message except the given one.
+Packet Transmission 
+	After completing the setup phase, S enters the packet transmission phase. S transmits packets to PSD according to the following steps. Before sending out a packet Pi, where i is a sequence number that uniquely identifies Pi, S computes  and generates the HLA signatures of ri for node nj, as follows  the node has received, and it relays  to the next hop on the route. The last hop, i.e., node nK, only forwards Pi to the destination D. As proved in Theorem 4 in Section 4.3, the special structure of the one-way chained encryption construction in (4) dictates that an upstream node on the route cannot get a copy of the HLA signature intended for a downstream node, and thus the construction is resilient to the collusion model defined in Section 3.2. Note that here we consider the verification of the integrity of Pi as an orthogonal problem to that of verifying the tag tji. If the verification of Pi fails, node n1 should also stop forwarding the packet and should mark it accordingly in its proof-of-reception database. 	
+Audit Phase 
+This phase is triggered when the public auditor Ad receives an ADR message from S. The ADR message includes the id of the nodes on PSD, ordered in the downstream direction, i.e., n1; . . . ; nK, S’s HLA public key information, the sequence numbers of the most recent M packets sent by S, and the sequence numbers of the subset of these M packets that were received by D. Recall that we assume the information sent by S and D is truthful, because detecting attacks is in their interest. Ad conducts the auditing process as follows. Ad submits a random challenge where the elements cji’s are randomly chosen from Zp. Without loss of generality, let the sequence number of the packets recorded in the current proof-of-reception database be P1; . . . ; PM, with PM being the most recent packet sent by S. the above mechanism only guarantees that a node cannot understate its packet loss, i.e., it cannot claim the reception of a packet that it actually did not receive. This mechanism cannot prevent a node from overly stating its packet loss by claiming that it did not receive a packet that it actually received. 
+Detection Phase 
+The public auditor Ad enters the detection phase after receiving and auditing the reply to its challenge from all nodes on PSD. The main tasks of Ad in this phase include the following: detecting any overstatement of packet loss at each node, constructing a packet-loss bitmap .
+
+CHAPTER-6
+SYSTEM TESTING
+	When a system is developed, it is expected that it performs properly. In practice, however, some errors always occur. The main purpose of testing an information system is to find the errors and correct them. A successful test is one, which find an error. The main objectives of the system testing are
+
+To ensure during the operation that the system will perform as per specified in the design phase.
+To make sure that the system meets user requirements during operations.
+To verify that the controls incorporated in the system functions as intended.
+To see that if correct inputs are fed into the system, it provides perfect output.
+To verify that during operation incorrect input processing and output will be deleted.
+
+Software testing is a critical element of software quality assurance and represents the ultimate review of specification, design and coding. If the testing conducted successfully, it will uncover errors in the software. As a secondary benefit, testing demonstrates that the software functions appear to be working according to specification and that performance requirements appear to have been made.
+
+The scope of the system test should include both manual operations and computer operations system testing is comprehensive evaluation of the programs, manual procedures, computer operations and controls.
+
+System testing is the process of checking if the developed system is working according to the original objectives and requirements. All testing needs to be conducted in accordance to the test conditions specifies earlier.
+
+This will ensure that the test coverage meets the requirement and that testing is done in semantic manner. System testing accounts for the largest percentage of technical effort in the software development phase. 
+
+There are three aspects of system testing:
+
+Unit testing
+Validation testing
+Sub System testing
+
+UNIT TESTING 
+The application is tested in small units like functions so as to check that the function achieves the desired functionality when correct input is supplied. In computer programming, unit testing is a method by which individual units of source code, sets of one or more computer program modules together with associated control data, usage procedures, and operating procedures, are tested to determine if they are fit for use.
+
+ Intuitively, one can view a unit as the smallest testable part of an application. In procedural programming a unit could be an entire module but is more commonly an individual function or procedure. In object-oriented programming a unit is often an entire interface, such as a class, but could be an individual method. Unit tests are created by programmers or occasionally by white box testers during the development process.
+
+Integration Testing
+ Integration testing is to test the project by connecting each module. The admin has to check whether the connection between the modules is correct.
+
+Validation testing
+The application is tested to check how it responds to various kinds of input given. The user should be intimated of any kind of exceptions in a more understandable manner so that debugging becomes easier.                                                            
+At the culmination of the black box testing, software is completely assembled as a package; interfacing errors have been uncovered and corrected. Next stage is the validation testing and it can be defined in many ways, but a simple definition is that the validation succeeds when the software functions in the manner that can be reasonably expected by the user. When an user enters incorrect inputs it should not display error messages, instead it should display helpful messages enabling user to use the tool properly. The tool is tested with test data as well as live data and has been found to work properly in the networked environment.
+Validation is Quality assurance process of establishing evidence that provides a high degree of assurance that a product, service, or system accomplishes its intended requirements. This often involves acceptance of fitness for purpose with end users and other product stakeholders. For example, when the user skips the username it shows an error message asking for username.
+
+Verification Testing
+            Verification is a Quality control process that is used to evaluate whether or not a product, service, or system complies with regulations, specifications, or conditions imposed at the start of a development phase. Verification can be in development, scale-up, or production. This is often an internal process. In the verification process, after giving the username and password the data is verified with the data in the database.
+
+                      In most ways, System Security behaves in ways that are typical to rogue ant-virus programs. Infections typically occur by way of Trojan Horse, and the Trojan is hidden in some ordinary, harmless-looking thing you come across online. System Security infections are often the result of a Trojan hidden in a video codec, free download, or even a click-through pop-up screen on a website. That means that if your computer is infected with System Security, it is a surprise to you. This is all part of the scam's attempt to get you to think that System Security has some legitimate connection	with	Windows. 
+
+
+TEST CASE
+A test case, in software engineering, is a set of conditions or variables under which a tester will determine whether an application, software system or one of its features is working as it was originally established for it to do. The mechanism for determining whether a software program or system has passed or failed such a test is known as a test oracle. In some settings, an oracle could be a requirement or use case, while in others it could be a heuristic. It may take many test cases to determine that a software program or system is considered sufficiently scrutinized to be released. Test cases are often referred to as test scripts, particularly when written - when they are usually collected into test suites.
+Ideally, each test case is independent from the others: substitutes like method stubs, mock objects, fakes and test harnesses can be used to assist testing a module in isolation. Unit tests are typically written and run by software developers to ensure that code meets its design and behaves as intended. Its implementation can vary from being very manual to being formalized as part of build automation.
+
+In order to fully test that all the requirements of an application are met, there must be at least two test cases for each requirement: one positive test and one negative test. If a requirement has sub-requirements, each sub-requirement must have at least two test cases. Keeping track of the link between the requirement and the test is frequently done using a traceability matrix. Written test cases should include a description of the functionality to be tested, and the preparation required to ensure that the test can be conducted.
+A formal written test-case is characterized by a known input and by an expected output, which is worked out before the test is executed. The known input should test a precondition and the expected output should test a post condition.
+
+
+
+CHAPTER-7
+SYSTEM IMPLEMENTATION
+Implementation is the stage in the project where the theoretical design is turned into a working system. The most critical stage is achieving a successful system and in giving confidence on the new system for the users, what it will work efficient and effectively. It involves careful planning, investing of the current system, and its constraints on implementation, design of methods to achieve the changeover methods.
+The implementation process begins with preparing a plan for the implementation of the system. According to this plan, the activities are to be carried out in these plans; discussion has been made regarding the equipment, resources and how to test activities.
+The coding step translates a detail design representation into a programming language realization. Programming languages are vehicles for communication between human and computers programming language characteristics and coding style can profoundly affect software quality and maintainability. The coding is done with the following characteristics in mind.
+Ease of design to code translation.
+Code efficiency.
+Memory efficiency.
+Maintainability.
+The user should be very careful while implementing a project to ensure what they have planned is properly implemented. The user should not change the purpose of project while implementing. The user should not go in a roundabout way to achieve a solution; it should be direct, crisp and clear and up to the point.
+
+
+
+
+CHAPTER-8
+CONCLUSION
+A novel key management scheme for key transfer among sms in heterogeneous VCS networks. This scheme introduces blockchain concept and optimizes the performance using dynamic transaction collection periods. The proposed blockchain structure allows key transfer securely within the decentralized SM network. We developed an effective and flexible transaction collection period selection method to shrink the key transfer time of blockchain scheme. Two components are discussed: blockchain based key management scheme and dynamic transaction collection scheme. Here, first studied cryptographic schemes’ processing time which composes the key transfer time. Secondly, by simulating a range of 0 to 2000 transactions transfer from one security domain to another, blockchain structure achieves more efficiency and robustness compared to the traditional structure. Finally, dynamic transaction collection period further optimize the key transfer time cost. With the help of our mathematical model, sms are able to decide how to use different transaction collection periods. This work focuses to further take privacy issues into consideration, including the investigation of a system which provides both security and privacy. 
+
+
+
+
+
+
+
+
+
+CHAPTER-9
+FUTURE ENHANCEMENT
+In future, an effective and flexible transaction collection can develop the period selection method to shrink the key transfer time of block chain scheme. We  are discussed: block chain based key management scheme and dynamic tree based data processing transaction collection scheme.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+BIBILOGRAPHY
+[1] L. J. Kish and E. J. Topol, “Unpatients-why patients should own their medical data,” Nature biotechnology, vol. 33, no. 9, pp. 921–924, 2015. 
+[2] J. H. Clippinger, “Why Self-Sovereignty Matters,” https: //idcubed.org/chapter-2-self-sovereignty-matters/, [Online; accessed 7-March-2017].
+ [3] S. Nakamoto, “Bitcoin: A peer-to-peer electronic cash system,” 2008. 
+[4] X. Liang, S. Shetty, D. Tosh, C. Kamhoua, K. Kwiat, and L. Njilla, “Provchain: A blockchain-based data provenance architecture in cloud environment with enhanced privacy and availability,” in International Symposium on Cluster, Cloud and Grid Computing. IEEE/ACM, 2017. 
+[5] D. K. Tosh, S. Shetty, X. Liang, C. A. Kamhoua, K. A. Kwiat, and L. Njilla, “Security implications of blockchain cloud with analysis of block withholding attack,” in Proceedings of the 17th IEEE/ACM International Symposium on Cluster, Cloud and Grid Computing, ser. CCGrid ’17. Piscataway, NJ, USA: IEEE Press, 2017, pp. 458–467. [Online]. Available: https://doi.org/10.1109/CCGRID.2017.111 
+
+
+
+
+
+
+
+
+
+APPENDIX
+SAMPLE CODE LISTING
+Homepage
+/*
+ * To change this license header, choose License Headers in Project Properties.
+ * To change this template file, choose Tools | Templates
+ * and open the template in the editor.
+ */
+package blockchain;
+
+import java.awt.Color;
+import java.awt.Dimension;
+import java.awt.Toolkit;
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.ResultSet;
+import java.sql.Statement;
+import javax.swing.Icon;
+import javax.swing.ImageIcon;
+import javax.swing.JLabel;
+
+/**
+ *
+ * @author Green
+ */
+public class Home extends javax.swing.JFrame {
+
+    /**
+     * Creates new form Home
+     */
+    public Home() {
+        initComponents();
+    }
+
+    /**
+     * This method is called from within the constructor to initialize the form.
+     * WARNING: Do NOT modify this code. The content of this method is always
+     * regenerated by the Form Editor.
+     */
+    @SuppressWarnings("unchecked")
+    // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
+    private void initComponents() {
+
+        jPanel1 = new javax.swing.JPanel();
+        jLabel1 = new javax.swing.JLabel();
+        n1 = new javax.swing.JLabel();
+        jLabel3 = new javax.swing.JLabel();
+        n2 = new javax.swing.JLabel();
+        jLabel5 = new javax.swing.JLabel();
+        n3 = new javax.swing.JLabel();
+        jLabel7 = new javax.swing.JLabel();
+        n4 = new javax.swing.JLabel();
+        refresh = new javax.swing.JButton();
+        n11 = new javax.swing.JLabel();
+        n21 = new javax.swing.JLabel();
+        n31 = new javax.swing.JLabel();
+        n41 = new javax.swing.JLabel();
+        jScrollPane1 = new javax.swing.JScrollPane();
+        jTable1 = new javax.swing.JTable();
+        jLabel2 = new javax.swing.JLabel();
+        acnode = new javax.swing.JTextField();
+
+        setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+        addWindowListener(new java.awt.event.WindowAdapter() {
+            public void windowOpened(java.awt.event.WindowEvent evt) {
+                formWindowOpened(evt);
+            }
+        });
+
+        jPanel1.setBackground(new java.awt.Color(204, 255, 204));
+
+        jLabel1.setFont(new java.awt.Font("Times New Roman", 1, 14)); // NOI18N
+        jLabel1.setText("Node 1");
+
+        n1.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/C1.png"))); // NOI18N
+
+        jLabel3.setFont(new java.awt.Font("Times New Roman", 1, 14)); // NOI18N
+        jLabel3.setText("Node 2");
+
+        n2.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/C1.png"))); // NOI18N
+
+        jLabel5.setFont(new java.awt.Font("Times New Roman", 1, 14)); // NOI18N
+        jLabel5.setText("Node 3");
+
+        n3.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/C1.png"))); // NOI18N
+
+        jLabel7.setFont(new java.awt.Font("Times New Roman", 1, 14)); // NOI18N
+        jLabel7.setText("Node 4");
+
+        n4.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/C1.png"))); // NOI18N
+
+        refresh.setBackground(new java.awt.Color(255, 0, 255));
+        refresh.setFont(new java.awt.Font("Times New Roman", 1, 14)); // NOI18N
+        refresh.setText("Refresh");
+        refresh.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                refreshActionPerformed(evt);
+            }
+        });
+
+        n11.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/C2.png"))); // NOI18N
+
+        n21.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/C2.png"))); // NOI18N
+
+        n31.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/C2.png"))); // NOI18N
+
+        n41.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/C2.png"))); // NOI18N
+
+        jTable1.setModel(new javax.swing.table.DefaultTableModel(
+            new Object [][] {
+                {null, null, null},
+                {null, null, null},
+                {null, null, null},
+                {null, null, null}
+            },
+            new String [] {
+                "S. NO", "Username", "Node Status"
+            }
+        ) {
+            Class[] types = new Class [] {
+                java.lang.String.class, java.lang.String.class, java.lang.String.class
+            };
+            boolean[] canEdit = new boolean [] {
+                false, false, false
+            };
+
+            public Class getColumnClass(int columnIndex) {
+                return types [columnIndex];
+            }
+
+            public boolean isCellEditable(int rowIndex, int columnIndex) {
+                return canEdit [columnIndex];
+            }
+        });
+        jTable1.setToolTipText("");
+        jScrollPane1.setViewportView(jTable1);
+
+        jLabel2.setFont(new java.awt.Font("Times New Roman", 1, 14)); // NOI18N
+        jLabel2.setText("Active Nodes");
+
+        acnode.setFont(new java.awt.Font("Times New Roman", 1, 14)); // NOI18N
+        acnode.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                acnodeActionPerformed(evt);
+            }
+        });
+
+        javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
+        jPanel1.setLayout(jPanel1Layout);
+        jPanel1Layout.setHorizontalGroup(
+            jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel1Layout.createSequentialGroup()
+                .addGap(0, 0, Short.MAX_VALUE)
+                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel1Layout.createSequentialGroup()
+                        .addComponent(n4)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(n41)
+                        .addGap(227, 227, 227))
+                    .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel1Layout.createSequentialGroup()
+                        .addComponent(jLabel7)
+                        .addGap(239, 239, 239))))
+            .addGroup(jPanel1Layout.createSequentialGroup()
+                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(jPanel1Layout.createSequentialGroup()
+                        .addContainerGap()
+                        .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
+                            .addGroup(javax.swing.GroupLayout.Alignment.LEADING, jPanel1Layout.createSequentialGroup()
+                                .addComponent(refresh)
+                                .addGap(43, 43, 43)
+                                .addComponent(jLabel2)
+                                .addGap(18, 18, 18)
+                                .addComponent(acnode, javax.swing.GroupLayout.PREFERRED_SIZE, 57, javax.swing.GroupLayout.PREFERRED_SIZE))
+                            .addComponent(n1, javax.swing.GroupLayout.Alignment.LEADING)))
+                    .addGroup(jPanel1Layout.createSequentialGroup()
+                        .addGap(34, 34, 34)
+                        .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, 600, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addGroup(jPanel1Layout.createSequentialGroup()
+                                .addComponent(jLabel1)
+                                .addGap(187, 187, 187)
+                                .addComponent(jLabel3))
+                            .addGroup(jPanel1Layout.createSequentialGroup()
+                                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                                    .addGroup(jPanel1Layout.createSequentialGroup()
+                                        .addGap(170, 170, 170)
+                                        .addComponent(n3)
+                                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED))
+                                    .addGroup(jPanel1Layout.createSequentialGroup()
+                                        .addGap(14, 14, 14)
+                                        .addComponent(n11)
+                                        .addGap(2, 2, 2)))
+                                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                                    .addComponent(n31)
+                                    .addGroup(jPanel1Layout.createSequentialGroup()
+                                        .addComponent(n2)
+                                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                                        .addComponent(n21))))))
+                    .addGroup(jPanel1Layout.createSequentialGroup()
+                        .addGap(223, 223, 223)
+                        .addComponent(jLabel5)))
+                .addContainerGap(103, Short.MAX_VALUE))
+        );
+        jPanel1Layout.setVerticalGroup(
+            jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(jPanel1Layout.createSequentialGroup()
+                .addContainerGap()
+                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(jPanel1Layout.createSequentialGroup()
+                        .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                            .addComponent(refresh)
+                            .addComponent(jLabel2)
+                            .addComponent(acnode, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                        .addGap(39, 39, 39)
+                        .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, 144, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addGroup(jPanel1Layout.createSequentialGroup()
+                                .addGap(45, 45, 45)
+                                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                                    .addComponent(jLabel1)
+                                    .addComponent(jLabel3))
+                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                                    .addComponent(n21)
+                                    .addComponent(n11, javax.swing.GroupLayout.PREFERRED_SIZE, 26, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                    .addComponent(n2)))
+                            .addGroup(jPanel1Layout.createSequentialGroup()
+                                .addGap(76, 76, 76)
+                                .addComponent(n1, javax.swing.GroupLayout.PREFERRED_SIZE, 23, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 167, Short.MAX_VALUE)
+                        .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
+                            .addComponent(n3)
+                            .addComponent(n31))
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(jLabel5)
+                        .addGap(98, 98, 98))
+                    .addGroup(jPanel1Layout.createSequentialGroup()
+                        .addGap(312, 312, 312)
+                        .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
+                            .addComponent(n41)
+                            .addComponent(n4))
+                        .addGap(18, 18, 18)
+                        .addComponent(jLabel7)
+                        .addGap(0, 0, Short.MAX_VALUE))))
+        );
+
+        javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
+        getContentPane().setLayout(layout);
+        layout.setHorizontalGroup(
+            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(layout.createSequentialGroup()
+                .addContainerGap()
+                .addComponent(jPanel1, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                .addContainerGap())
+        );
+        layout.setVerticalGroup(
+            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addComponent(jPanel1, javax.swing.GroupLayout.Alignment.TRAILING, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+        );
+
+        pack();
+    }// </editor-fold>//GEN-END:initComponents
+
+    private void formWindowOpened(java.awt.event.WindowEvent evt) {//GEN-FIRST:event_formWindowOpened
+        // TODO add your handling code here:
+       Dimension dim = Toolkit.getDefaultToolkit().getScreenSize();
+this.setLocation(dim.width/2-this.getSize().width/2, dim.height/2-this.getSize().height/2);
+this.setResizable(false);
+        
+       n11.setVisible(false);
+       n21.setVisible(false);
+       n31.setVisible(false);
+       n41.setVisible(false);
+    }//GEN-LAST:event_formWindowOpened
+
+    private void refreshActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_refreshActionPerformed
+        
+        
+        Statement st=null;
+         try
+        {
+ String url="jdbc:mysql://localhost:3306/block_chain";
+Class.forName("com.mysql.jdbc.Driver");
+Connection con =DriverManager.getConnection(url,"root","root");
+ st=con.createStatement();
+ int mid=0;
+ String q1="select max(id) mid from register where s=1";
+ ResultSet rs=st.executeQuery(q1);
+ 
+ 
+   
+     
+ 
+ if(rs.next())
+ {
+     mid=rs.getInt("mid");
+ }
+ if(mid==1)
+ {
+     
+   n1.setVisible(false);
+   n11.setVisible(true);
+   
+    n2.setVisible(true);
+   n21.setVisible(false);
+   
+    n3.setVisible(true);
+   n31.setVisible(false);
+   
+    n4.setVisible(true);
+   n41.setVisible(false);
+   
+   
+     
+ }
+ else if(mid==2)
+ {
+      n1.setVisible(false);
+   n11.setVisible(true);
+   
+    n2.setVisible(false);
+   n21.setVisible(true);
+   
+    n3.setVisible(true);
+   n31.setVisible(false);
+   
+    n4.setVisible(true);
+   n41.setVisible(false);
+ }
+ else if(mid==3)
+ {
+      n1.setVisible(false);
+   n11.setVisible(true);
+   
+    n2.setVisible(false);
+   n21.setVisible(true);
+   
+    n3.setVisible(false);
+   n31.setVisible(true);
+   
+    n4.setVisible(true);
+   n41.setVisible(false);
+ }
+ else if(mid==4)
+ {
+       n1.setVisible(false);
+   n11.setVisible(true);
+   
+    n2.setVisible(false);
+   n21.setVisible(true);
+   
+    n3.setVisible(false);
+   n31.setVisible(true);
+   
+    n4.setVisible(false);
+   n41.setVisible(true);
+ }
+ else
+ {
+     n1.setVisible(true);
+   n11.setVisible(false);
+   
+    n2.setVisible(true);
+   n21.setVisible(false);
+   
+    n3.setVisible(true);
+   n31.setVisible(false);
+   
+    n4.setVisible(true);
+   n41.setVisible(false);
+ }
+ 
+ acnode.setText(""+mid);
+ acnode.setEditable(false);
+ 
+   jTable1.setSize( 300, 400);
+		jTable1.setBackground( Color.white );
+                
+                this.setResizable(false);
+                
+                 try
+      {
+       String qry="select * from register  ";
+         
+         
+            ResultSet rr=st.executeQuery(qry);
+            int i=0;
+            while(rr.next())
+            {
+              //  jTable1.setValueAt(rr.getString("name"),no,0);
+               
+              
+               jTable1.setValueAt(i+1,i,0); 
+               jTable1.setValueAt(rr.getString("uname"),i,1); 
+             //  jTable1.setValueAt(rr.getString("s"),i,2);
+               
+               
+              System.out.println("Name :: "+rr.getString("name")) ;
+               
+               if(rr.getString("s").equals("1"))
+               {
+                      
+                   jTable1.setValueAt("Ready",i,2);
+               }
+               else
+               {
+                   jTable1.setValueAt("Not Ready",i,2);
+               }
+               
+                i=i+1;
+            }
+      }
+      catch(Exception e)
+      {
+          
+      }
+ 
+ 
+ 
+        }
+         catch(Exception e)
+         {
+             
+         } 
+        
+        
+        
+        
+        
+        
+        
+        
+        
+    }//GEN-LAST:event_refreshActionPerformed
+
+    private void acnodeActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_acnodeActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_acnodeActionPerformed
+protected ImageIcon createImageIcon(String path,
+                                           String description) {
+    java.net.URL imgURL = getClass().getResource(path);
+    if (imgURL != null) {
+        return new ImageIcon(imgURL, description);
+    } else {
+        System.err.println("Couldn't find file: " + path);
+        return null;
+    }
+}
+
+    /**
+     * @param args the command line arguments
+     */
+    public static void main(String args[]) {
+        /* Set the Nimbus look and feel */
+        //<editor-fold defaultstate="collapsed" desc=" Look and feel setting code (optional) ">
+        /* If Nimbus (introduced in Java SE 6) is not available, stay with the default look and feel.
+         * For details see http://download.oracle.com/javase/tutorial/uiswing/lookandfeel/plaf.html 
+         */
+        try {
+            for (javax.swing.UIManager.LookAndFeelInfo info : javax.swing.UIManager.getInstalledLookAndFeels()) {
+                if ("Nimbus".equals(info.getName())) {
+                    javax.swing.UIManager.setLookAndFeel(info.getClassName());
+                    break;
+                }
+            }
+        } catch (ClassNotFoundException ex) {
+            java.util.logging.Logger.getLogger(Home.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+        } catch (InstantiationException ex) {
+            java.util.logging.Logger.getLogger(Home.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+        } catch (IllegalAccessException ex) {
+            java.util.logging.Logger.getLogger(Home.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+        } catch (javax.swing.UnsupportedLookAndFeelException ex) {
+            java.util.logging.Logger.getLogger(Home.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+        }
+        //</editor-fold>
+
+        /* Create and display the form */
+        java.awt.EventQueue.invokeLater(new Runnable() {
+            public void run() {
+                new Home().setVisible(true);
+            }
+        });
+    }
+
+    // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JTextField acnode;
+    private javax.swing.JLabel jLabel1;
+    private javax.swing.JLabel jLabel2;
+    private javax.swing.JLabel jLabel3;
+    private javax.swing.JLabel jLabel5;
+    private javax.swing.JLabel jLabel7;
+    private javax.swing.JPanel jPanel1;
+    private javax.swing.JScrollPane jScrollPane1;
+    private javax.swing.JTable jTable1;
+    private javax.swing.JLabel n1;
+    private javax.swing.JLabel n11;
+    private javax.swing.JLabel n2;
+    private javax.swing.JLabel n21;
+    private javax.swing.JLabel n3;
+    private javax.swing.JLabel n31;
+    private javax.swing.JLabel n4;
+    private javax.swing.JLabel n41;
+    private javax.swing.JButton refresh;
+    // End of variables declaration//GEN-END:variables
+}
+User login
+/*
+ * To change this license header, choose License Headers in Project Properties.
+ * To change this template file, choose Tools | Templates
+ * and open the template in the editor.
+ */
+package blockchain;
+
+import java.awt.Frame;
+import javax.swing.JFrame;
+import blockchain.Db;
+import java.awt.Dimension;
+import java.awt.Toolkit;
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.ResultSet;
+import java.sql.Statement;
+import static javax.swing.JOptionPane.showMessageDialog;
+
+/**
+ *
+ * @author Green
+ */
+public class Login extends javax.swing.JFrame {
+
+    /**
+     * Creates new form Login
+     */
+    public Login() {
+        initComponents();
+        // JFrame.setState(Frame.NORMAL);
+    }
+
+    /**
+     * This method is called from within the constructor to initialize the form.
+     * WARNING: Do NOT modify this code. The content of this method is always
+     * regenerated by the Form Editor.
+     */
+    @SuppressWarnings("unchecked")
+    // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
+    private void initComponents() {
+
+        jPanel1 = new javax.swing.JPanel();
+        jLabel1 = new javax.swing.JLabel();
+        jLabel2 = new javax.swing.JLabel();
+        jLabel3 = new javax.swing.JLabel();
+        uname = new javax.swing.JTextField();
+        skey = new javax.swing.JTextField();
+        jButton1 = new javax.swing.JButton();
+        jLabel4 = new javax.swing.JLabel();
+        pass = new javax.swing.JPasswordField();
+
+        setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+        addWindowListener(new java.awt.event.WindowAdapter() {
+            public void windowOpened(java.awt.event.WindowEvent evt) {
+                formWindowOpened(evt);
+            }
+        });
+
+        jPanel1.setBackground(new java.awt.Color(204, 204, 255));
+
+        jLabel1.setFont(new java.awt.Font("Times New Roman", 1, 18)); // NOI18N
+        jLabel1.setText("INTEGRATING BLOCKCHAIN");
+
+        jLabel2.setFont(new java.awt.Font("Times New Roman", 1, 14)); // NOI18N
+        jLabel2.setText("Name");
+
+        jLabel3.setFont(new java.awt.Font("Times New Roman", 1, 14)); // NOI18N
+        jLabel3.setText("Password");
+
+        uname.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                unameActionPerformed(evt);
+            }
+        });
+
+        jButton1.setBackground(new java.awt.Color(153, 0, 0));
+        jButton1.setFont(new java.awt.Font("Times New Roman", 1, 14)); // NOI18N
+        jButton1.setForeground(new java.awt.Color(255, 255, 255));
+        jButton1.setText("Login");
+        jButton1.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                jButton1ActionPerformed(evt);
+            }
+        });
+
+        jLabel4.setFont(new java.awt.Font("Times New Roman", 1, 14)); // NOI18N
+        jLabel4.setText("Secret Key");
+
+        javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
+        jPanel1.setLayout(jPanel1Layout);
+        jPanel1Layout.setHorizontalGroup(
+            jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(jPanel1Layout.createSequentialGroup()
+                .addGap(195, 195, 195)
+                .addComponent(jButton1)
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel1Layout.createSequentialGroup()
+                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
+                    .addGroup(javax.swing.GroupLayout.Alignment.LEADING, jPanel1Layout.createSequentialGroup()
+                        .addGap(110, 110, 110)
+                        .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addComponent(jLabel3)
+                            .addComponent(jLabel2)
+                            .addComponent(jLabel4))
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                        .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                            .addComponent(uname)
+                            .addComponent(skey)
+                            .addComponent(pass, javax.swing.GroupLayout.DEFAULT_SIZE, 179, Short.MAX_VALUE)))
+                    .addGroup(jPanel1Layout.createSequentialGroup()
+                        .addContainerGap(138, Short.MAX_VALUE)
+                        .addComponent(jLabel1)))
+                .addGap(105, 105, 105))
+        );
+        jPanel1Layout.setVerticalGroup(
+            jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(jPanel1Layout.createSequentialGroup()
+                .addGap(24, 24, 24)
+                .addComponent(jLabel1)
+                .addGap(30, 30, 30)
+                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(jLabel2)
+                    .addComponent(uname, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(jPanel1Layout.createSequentialGroup()
+                        .addGap(25, 25, 25)
+                        .addComponent(jLabel3)
+                        .addGap(13, 13, 13))
+                    .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel1Layout.createSequentialGroup()
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(pass, javax.swing.GroupLayout.PREFERRED_SIZE, 43, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(5, 5, 5)))
+                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
+                    .addComponent(jLabel4)
+                    .addComponent(skey, javax.swing.GroupLayout.PREFERRED_SIZE, 41, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 44, Short.MAX_VALUE)
+                .addComponent(jButton1)
+                .addGap(27, 27, 27))
+        );
+
+        javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
+        getContentPane().setLayout(layout);
+        layout.setHorizontalGroup(
+            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addComponent(jPanel1, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+        );
+        layout.setVerticalGroup(
+            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addComponent(jPanel1, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+        );
+
+        pack();
+    }// </editor-fold>//GEN-END:initComponents
+
+    private void unameActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_unameActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_unameActionPerformed
+
+    private void jButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton1ActionPerformed
+       
+        
+         Statement st=null;
+         String uname1=uname.getText().toString();
+         String pass1=pass.getText().toString();
+         String skey1=skey.getText().toString();
+      
+         try
+        {
+ String url="jdbc:mysql://localhost:3306/block_chain";
+Class.forName("com.mysql.jdbc.Driver");
+Connection con =DriverManager.getConnection(url,"root","root");
+ st=con.createStatement();
+ 
+ String p1="";
+ String k1="";
+            if(uname1.equals("") || pass1.equals(""))
+            {
+                showMessageDialog(null, "Please, Fill all the fields");
+                this.hide();
+                new Login().setVisible(true);
+            }
+            else
+            {
+                String qry="select * from register where uname='"+uname1+"' ";
+                ResultSet rr=st.executeQuery(qry);
+
+                if(rr.next())
+                {
+                 p1=rr.getString("pass")   ;
+                 k1=rr.getString("skey");
+                 
+                 
+                }
+                else
+                    {
+                        showMessageDialog(null, "Invalid Username/Password");
+                        this.hide();
+                        new Login().setVisible(true);
+
+                    }
+                    
+                        if(skey1.equals(k1) && p1.equals(pass1))
+                    {
+                        
+                        
+                    String qry1="update register set s=1 where uname='"+uname1+"'  ";
+                   int rs=st.executeUpdate(qry1);
+                   if(rs>0)
+                   {
+                        this.hide();
+                        new Login().setVisible(true);
+                   }
+                    
+                    
+                    }
+                        
+                    
+                    
+               
+               
+               
+            }
+        
+        
+        }
+        catch(Exception e)
+        {
+            
+        }
+        
+        
+        
+        
+        
+        
+    }//GEN-LAST:event_jButton1ActionPerformed
+
+    private void formWindowOpened(java.awt.event.WindowEvent evt) {//GEN-FIRST:event_formWindowOpened
+        // TODO add your handling code here:
+        Dimension dim = Toolkit.getDefaultToolkit().getScreenSize();
+this.setLocation(dim.width/2-this.getSize().width/2, dim.height/2-this.getSize().height/2);
+this.setResizable(false);
+    }//GEN-LAST:event_formWindowOpened
+
+    /**
+     * @param args the command line arguments
+     */
+    public static void main(String args[]) {
+        /* Set the Nimbus look and feel */
+        //<editor-fold defaultstate="collapsed" desc=" Look and feel setting code (optional) ">
+        /* If Nimbus (introduced in Java SE 6) is not available, stay with the default look and feel.
+         * For details see http://download.oracle.com/javase/tutorial/uiswing/lookandfeel/plaf.html 
+         */
+        try {
+            for (javax.swing.UIManager.LookAndFeelInfo info : javax.swing.UIManager.getInstalledLookAndFeels()) {
+                if ("Nimbus".equals(info.getName())) {
+                    javax.swing.UIManager.setLookAndFeel(info.getClassName());
+                    break;
+                }
+            }
+        } catch (ClassNotFoundException ex) {
+            java.util.logging.Logger.getLogger(Login.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+        } catch (InstantiationException ex) {
+            java.util.logging.Logger.getLogger(Login.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+        } catch (IllegalAccessException ex) {
+            java.util.logging.Logger.getLogger(Login.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+        } catch (javax.swing.UnsupportedLookAndFeelException ex) {
+            java.util.logging.Logger.getLogger(Login.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+        }
+        //</editor-fold>
+
+        /* Create and display the form */
+        java.awt.EventQueue.invokeLater(new Runnable() {
+            public void run() {
+                new Login().setVisible(true);
+            }
+        });
+    }
+
+    // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JButton jButton1;
+    private javax.swing.JLabel jLabel1;
+    private javax.swing.JLabel jLabel2;
+    private javax.swing.JLabel jLabel3;
+    private javax.swing.JLabel jLabel4;
+    private javax.swing.JPanel jPanel1;
+    private javax.swing.JPasswordField pass;
+    private javax.swing.JTextField skey;
+    private javax.swing.JTextField uname;
+    // End of variables declaration//GEN-END:variables
+}
+Registration
+/*
+ * To change this license header, choose License Headers in Project Properties.
+ * To change this template file, choose Tools | Templates
+ * and open the template in the editor.
+ */
+package blockchain;
+
+import java.awt.Dimension;
+import java.awt.Toolkit;
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.ResultSet;
+import java.sql.Statement;
+import static javax.swing.JOptionPane.showMessageDialog;
+
+/**
+ *
+ * @author Green
+ */
+public class Main extends javax.swing.JFrame {
+
+    
+    Statement st=null;
+    /**
+     * Creates new form Main
+     */
+    public Main() {
+        initComponents();
+    }
+
+    /**
+     * This method is called from within the constructor to initialize the form.
+     * WARNING: Do NOT modify this code. The content of this method is always
+     * regenerated by the Form Editor.
+     */
+    @SuppressWarnings("unchecked")
+    // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
+    private void initComponents() {
+
+        jPanel2 = new javax.swing.JPanel();
+        jLabel1 = new javax.swing.JLabel();
+        jButton4 = new javax.swing.JButton();
+        jButton5 = new javax.swing.JButton();
+        jButton6 = new javax.swing.JButton();
+        jLabel2 = new javax.swing.JLabel();
+
+        setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+        addWindowListener(new java.awt.event.WindowAdapter() {
+            public void windowOpened(java.awt.event.WindowEvent evt) {
+                formWindowOpened(evt);
+            }
+        });
+
+        jPanel2.setLayout(null);
+
+        jLabel1.setFont(new java.awt.Font("Times New Roman", 1, 18)); // NOI18N
+        jLabel1.setForeground(new java.awt.Color(255, 255, 255));
+        jLabel1.setText("          INTEGRATING BLOCKCHAIN");
+        jPanel2.add(jLabel1);
+        jLabel1.setBounds(7, 22, 380, 22);
+
+        jButton4.setBackground(new java.awt.Color(250, 0, 250));
+        jButton4.setFont(new java.awt.Font("Times New Roman", 1, 14)); // NOI18N
+        jButton4.setText("Register");
+        jButton4.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                jButton4ActionPerformed(evt);
+            }
+        });
+        jPanel2.add(jButton4);
+        jButton4.setBounds(20, 100, 90, 40);
+
+        jButton5.setBackground(new java.awt.Color(250, 0, 250));
+        jButton5.setFont(new java.awt.Font("Times New Roman", 1, 14)); // NOI18N
+        jButton5.setText("Login");
+        jButton5.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                jButton5ActionPerformed(evt);
+            }
+        });
+        jPanel2.add(jButton5);
+        jButton5.setBounds(150, 100, 90, 40);
+
+        jButton6.setBackground(new java.awt.Color(250, 0, 250));
+        jButton6.setFont(new java.awt.Font("Times New Roman", 1, 14)); // NOI18N
+        jButton6.setText("TurnOff");
+        jButton6.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                jButton6ActionPerformed(evt);
+            }
+        });
+        jPanel2.add(jButton6);
+        jButton6.setBounds(269, 100, 90, 40);
+
+        jLabel2.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/b.jpg"))); // NOI18N
+        jLabel2.setText("jLabel2");
+        jPanel2.add(jLabel2);
+        jLabel2.setBounds(0, 0, 370, 280);
+
+        javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
+        getContentPane().setLayout(layout);
+        layout.setHorizontalGroup(
+            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addComponent(jPanel2, javax.swing.GroupLayout.PREFERRED_SIZE, 378, javax.swing.GroupLayout.PREFERRED_SIZE)
+        );
+        layout.setVerticalGroup(
+            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(layout.createSequentialGroup()
+                .addComponent(jPanel2, javax.swing.GroupLayout.DEFAULT_SIZE, 269, Short.MAX_VALUE)
+                .addContainerGap())
+        );
+
+        pack();
+    }// </editor-fold>//GEN-END:initComponents
+
+    private void jButton4ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton4ActionPerformed
+        // TODO add your handling code here:
+        
+        new Register().setVisible(true);
+    }//GEN-LAST:event_jButton4ActionPerformed
+
+    private void formWindowOpened(java.awt.event.WindowEvent evt) {//GEN-FIRST:event_formWindowOpened
+        // TODO add your handling code here:
+        
+          Dimension dim = Toolkit.getDefaultToolkit().getScreenSize();
+this.setLocation(dim.width/2-this.getSize().width/2, dim.height/2-this.getSize().height/2);
+this.setResizable(false);
+    }//GEN-LAST:event_formWindowOpened
+
+    private void jButton5ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton5ActionPerformed
+        // TODO add your handling code here:
+        
+        new Login().setVisible(true);
+    }//GEN-LAST:event_jButton5ActionPerformed
+
+    private void jButton6ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton6ActionPerformed
+        // TODO add your handling code here:
+        
+         try
+        {
+ String url="jdbc:mysql://localhost:3306/block_chain";
+Class.forName("com.mysql.jdbc.Driver");
+Connection con =DriverManager.getConnection(url,"root","root");
+ st=con.createStatement();
+ 
+ String qry="update register set s=0";
+ int r1=st.executeUpdate(qry);
+ if(r1>0)
+ {
+     showMessageDialog(null, "Success");
+ }
+ 
+ 
+        }
+         
+         catch(Exception e)
+         {
+             
+         }
+        
+        
+    }//GEN-LAST:event_jButton6ActionPerformed
+
+    /**
+     * @param args the command line arguments
+     */
+    public static void main(String args[]) {
+        /* Set the Nimbus look and feel */
+        //<editor-fold defaultstate="collapsed" desc=" Look and feel setting code (optional) ">
+        /* If Nimbus (introduced in Java SE 6) is not available, stay with the default look and feel.
+         * For details see http://download.oracle.com/javase/tutorial/uiswing/lookandfeel/plaf.html 
+         */
+        try {
+            for (javax.swing.UIManager.LookAndFeelInfo info : javax.swing.UIManager.getInstalledLookAndFeels()) {
+                if ("Nimbus".equals(info.getName())) {
+                    javax.swing.UIManager.setLookAndFeel(info.getClassName());
+                    break;
+                }
+            }
+        } catch (ClassNotFoundException ex) {
+            java.util.logging.Logger.getLogger(Main.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+        } catch (InstantiationException ex) {
+            java.util.logging.Logger.getLogger(Main.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+        } catch (IllegalAccessException ex) {
+            java.util.logging.Logger.getLogger(Main.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+        } catch (javax.swing.UnsupportedLookAndFeelException ex) {
+            java.util.logging.Logger.getLogger(Main.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+        }
+        //</editor-fold>
+
+        /* Create and display the form */
+        java.awt.EventQueue.invokeLater(new Runnable() {
+            public void run() {
+                new Main().setVisible(true);
+            }
+        });
+    }
+
+    // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JButton jButton4;
+    private javax.swing.JButton jButton5;
+    private javax.swing.JButton jButton6;
+    private javax.swing.JLabel jLabel1;
+    private javax.swing.JLabel jLabel2;
+    private javax.swing.JPanel jPanel2;
+    // End of variables declaration//GEN-END:variables
+}
+SCREENSHOTS
+
+HOME
+
+VANET
+
+
+NETWORK TOPOLOGY
+
+
+DATA PROCESSING
+
+vehicle to vehicle data sharing
+
+message sending details
+
+Performance analysis of VANET
